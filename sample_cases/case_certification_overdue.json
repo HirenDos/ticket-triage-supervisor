@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE-2026-003",
+  "case_title": "Annual recertification workflow stuck — cannot complete 50058 submission",
+  "case_description": "Admin user at Valley View Properties reports that 8 tenants are past their annual recertification anniversary date but the system will not allow completing the HUD-50058 submission. Error message reads 'Certification period overlap detected' for all 8 units. Anniversary dates range from November 2025 to January 2026. Property is at risk of noncompliance finding if not resolved within 2 weeks.",
+  "attachments": [],
+  "reporter_role": "property manager",
+  "system_module": "Certification",
+  "created_at": "2026-01-17T08:30:00Z"
+}

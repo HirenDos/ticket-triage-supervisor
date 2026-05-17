@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE-2026-005",
+  "case_title": "TIC income verification error causing incorrect HAP payment calculation",
+  "case_description": "Compliance officer at Cedar Heights (Project-Based Section 8, 85 units) reports a cascading issue: a TIC for unit 214 incorrectly excluded self-employment income of $4,800/year causing the tenant to appear income-qualified. The incorrect TIC was used to calculate the HAP payment which is now $127/month too high. The error has persisted for 6 months across interim and annual certifications. Both the certification record and the HAP payment need correction and the owner may need to repay $762 in overpaid HAP.",
+  "attachments": [],
+  "reporter_role": "compliance officer",
+  "system_module": "Certification",
+  "created_at": "2026-01-19T10:15:00Z"
+}

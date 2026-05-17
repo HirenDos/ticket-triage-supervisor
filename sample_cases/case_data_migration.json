@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE-2026-004",
+  "case_title": "NAHMA XML bulk import failing for 340-unit portfolio migration",
+  "case_description": "Implementation team is migrating a 340-unit LIHTC portfolio from a legacy system. The NAHMA XML export from the legacy system is failing validation during import with error: 'Invalid schema version 2.1 — expected 2.3'. Approximately 1,240 historical certifications are blocked. The go-live date is in 3 weeks and manual data entry is not feasible at this scale. The legacy vendor has confirmed they cannot produce a 2.3 schema export.",
+  "attachments": [],
+  "reporter_role": "admin",
+  "system_module": "Data Migration",
+  "created_at": "2026-01-18T14:00:00Z"
+}
